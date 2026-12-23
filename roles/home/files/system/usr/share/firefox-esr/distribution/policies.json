@@ -12,6 +12,12 @@
         "https://addons.mozilla.org/firefox/downloads/latest/multi-account-containers/latest.xpi",
         "https://addons.mozilla.org/firefox/downloads/latest/vimium-ff/latest.xpi"
       ]
+    },
+    "WebsiteFilter": {
+      "Block": [
+	"*://youtube.com/*",
+	"*://www.youtube.com/*"
+      ]
     }
   }
 }
