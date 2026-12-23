@@ -46,7 +46,7 @@ debian_packages:
   - "slirp4netns"                        # podman dependency
   - "fuse-overlayfs"                     # podman overlay storage driver
   - "progress"                           # Coreutils Viewer
-  - "libglib2.0-bin"                     # gio
+  - "libglib2.0-bin"                     # gio, gsettings
   - "yt-dlp"                             # YouTube downloader
   - "ffmpeg"                             # ffmpeg
   - "jq"                                 # lightweight and flexible command-line JSON processor
