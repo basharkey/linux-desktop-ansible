@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=Emacs Calc
+Comment=Creates a new Emacs frame running (full-calc)
+Exec=emacsclient --create-frame --eval '(full-calc)'
+Type=Application
